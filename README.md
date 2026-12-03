@@ -59,7 +59,7 @@ MY-PORTFOLIO/
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/MY-PORTFOLIO.git
+git clone https://github.com/Sugunaa-S/MY-PORTFOLIO.git
 ```
 
 2. Open the project folder:
